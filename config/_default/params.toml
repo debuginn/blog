@@ -146,15 +146,15 @@ title = "推广"
 # text = "来小米，一起玩！校招、社招均可内推！"
 
 [[promote.items]]
-href = "https://www.xflash.info/#/register?code=yGSImRR7"
-icon = "network"
-text = "XFlash Cloud 稳定好用速度快节点多"
+href = "https://iassets.debuginn.com/"
+icon = "wallet"
+text = "知盈 iAssets · 记清家庭资产与负债"
 target = "_blank"
 
 [[promote.items]]
-href = "https://app.cloudcone.com/?ref=13045"
-icon = "cloud-network"
-text = "CloudCone VPS 每月仅需 $1.66"
+href = "https://plural.debuginn.com/"
+icon = "map-2"
+text = "多元派 · 查全球银行资料，比较跨境汇款工具"
 target = "_blank"
 
 [popular]
