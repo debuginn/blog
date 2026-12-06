@@ -17,7 +17,6 @@ published = ":date_full"
 lastUpdated = ":date_full"
 
 [sidebar]
-emoji = "🌏"
 subtitle = "永远相信美好的事情即将发生"
 avatar = "https://static.debuginn.com/20250929bC0ReU.jpg"
 
