@@ -43,7 +43,7 @@ jobs:
       - name: Decide deploy
         id: deploy
         run: |
-          if [[ "${{ github.event_name }}" == "workflow_dispatch" ]]; then
+          if [[ "${{ github.event_name }}" == "workflow_dispatch" || "${{ github.event_name }}" == "push" ]]; then
             echo "should_deploy=true" >> "$GITHUB_OUTPUT"
           elif [[ "${{ steps.content.outputs.changed }}" == "true" ]]; then
             echo "should_deploy=true" >> "$GITHUB_OUTPUT"
@@ -69,7 +69,7 @@ jobs:
         if: steps.deploy.outputs.should_deploy == 'true'
         uses: peaceiris/actions-hugo@v2
         with:
-          hugo-version: latest
+          hugo-version: "0.173.0"
           extended: true
 
       # Hugo 0.170+ requires a Dart Sass executable for CSS transpilation.
@@ -100,6 +100,7 @@ jobs:
         if: steps.deploy.outputs.should_deploy == 'true'
         run: |
           hugo --minify --gc
+          scripts/write-build-version.sh public
 
       # 10 Deploy 到 gh-pages
       - name: Deploy to GitHub Pages
