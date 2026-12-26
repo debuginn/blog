@@ -1,5 +1,1 @@
 <meta name="360-site-verification" content="6fea9fbe8bbd97a153c554293a3df3c3" />
-{{- if site.Params.buildVersion }}
-{{- $versionCSS := resources.Get "css/build-version.css" | minify | fingerprint -}}
-<link rel="stylesheet" href="{{ $versionCSS.RelPermalink }}" integrity="{{ $versionCSS.Data.Integrity }}">
-{{- end }}
