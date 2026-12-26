@@ -99,8 +99,7 @@ jobs:
       - name: Build site
         if: steps.deploy.outputs.should_deploy == 'true'
         run: |
-          hugo --minify --gc
-          scripts/write-build-version.sh public
+          scripts/build-site.sh public --minify --gc
 
       # 10 Deploy 到 gh-pages
       - name: Deploy to GitHub Pages
