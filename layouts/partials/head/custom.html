@@ -2,6 +2,4 @@
 {{- if site.Params.buildVersion }}
 {{- $versionCSS := resources.Get "css/build-version.css" | minify | fingerprint -}}
 <link rel="stylesheet" href="{{ $versionCSS.RelPermalink }}" integrity="{{ $versionCSS.Data.Integrity }}">
-{{- $versionJS := resources.Get "js/build-version.js" | minify | fingerprint -}}
-<script defer src="{{ $versionJS.RelPermalink }}" integrity="{{ $versionJS.Data.Integrity }}"></script>
 {{- end }}
