@@ -69,7 +69,7 @@ jobs:
         if: steps.deploy.outputs.should_deploy == 'true'
         uses: peaceiris/actions-hugo@v2
         with:
-          hugo-version: latest
+          hugo-version: "0.173.0"
           extended: true
 
       # Hugo 0.170+ requires a Dart Sass executable for CSS transpilation.
