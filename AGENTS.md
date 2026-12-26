@@ -84,7 +84,3 @@ The project uses GitHub Actions (`.github/workflows/deploy.yml`) for deployment:
 - **Submodules**: Be aware that `content/` is a submodule. Changes there might need to be committed to the submodule repo first, or handled via the parent repo's update mechanism.
 - **Theme Overrides**: To modify theme behavior, **do not edit `themes/` directly**. Copy the file to `layouts/` or `assets/` matching the theme's path to override it.
 - **Config Split**: When adding configuration, choose the appropriate file in `config/_default/` rather than dumping everything in `config.toml`.
-
-## Release versioning
-
-Use the automatic date + short commit build identifier. Preserve historical tags and framework/module version compatibility.

@@ -55,7 +55,3 @@ Make sure also to specify Hugo version in the environment variable `HUGO_VERSION
 
 ![Environment variable](https://user-images.githubusercontent.com/5889006/156917212-afb7c70d-ab85-480f-8288-b15781a462c0.png)
 </details>
-
-## Build version
-
-Production builds publish `/build-version.json` with `YYYYMMDD` plus the short Git commit and the full source commit. Versions are generated during the build; no manual semantic version bump is required.
